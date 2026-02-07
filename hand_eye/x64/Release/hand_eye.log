@@ -1,0 +1,10 @@
+﻿  源.cpp
+F:\vs_workspace\Software\PCL 1.12.0\include\pcl-1.12\pcl\io\low_level_io.h(77,16): warning C4996: '_open': This function or variable may be unsafe. Consider using _sopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\vs_workspace\Software\PCL 1.12.0\include\pcl-1.12\pcl\io\low_level_io.h(82,16): warning C4996: '_open': This function or variable may be unsafe. Consider using _sopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\vs_workspace\Software\PCL 1.12.0\include\pcl-1.12\pcl\visualization\interactor_style.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+F:\vs_workspace\Software\PCL 1.12.0\include\pcl-1.12\pcl\visualization\pcl_visualizer.h(1605,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  正在生成代码
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 4919 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  hand_eye.vcxproj -> F:\vs_workspace\work\2023.10.12 hand_eye\hand_eye\x64\Release\hand_eye.exe
